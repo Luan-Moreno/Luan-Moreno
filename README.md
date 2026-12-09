@@ -2,10 +2,21 @@
   Transformo dados em decisões estratégicas.
 </h3>
 <p align="center">
-  Trabalho com <strong>Python</strong>, <strong>SQL</strong>, <strong>Excel</strong> e <strong>Power BI</strong> para construir pipelines, analisar dados e entregar dashboards executivos.
+  Trabalho com <strong>Power BI</strong>, <strong>SQL</strong>, <strong>Python</strong> e <strong>Excel</strong> para construir pipelines, analisar dados e entregar dashboards executivos.
+</p>
+
+<p align="center">
+    <img width="70" height="70" align="center" alt="pl-300-insignia" src="https://github.com/user-attachments/assets/939f859c-f3f3-4c6b-8dd4-da49b8c13d2c" />
 </p>
 
 ---
+
+<h3 align="center">Visualização</h3>
+<p align="center">
+    <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+    <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+    <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white" />
+</p>
 
 <h3 align="center">Extração & Tratamento</h3>
 <p align="center">
@@ -19,13 +30,6 @@
     <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
     <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
     <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
-
-<h3 align="center">Visualização</h3>
-<p align="center">
-    <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-    <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-    <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white" />
 </p>
 
 ---
