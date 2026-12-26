@@ -24,7 +24,7 @@ Hoje estou aberto a vagas remotas de **Analista de Dados**.
 - **Python**: extração, tratamento e consolidação de bases, automação de relatórios
 - **Power BI e Fabric**: modelos semânticos, DAX, workspaces e governança
 - **Excel**: tratamento e consolidação de bases para projetos de consultoria
-- **IA generativa** (Claude Code) para desenvolver e manter projetos de BI
+- **IA generativa** Claude Code para desenvolver e manter projetos de BI
 
 Certificação **Microsoft PL-300**, Power BI Data Analyst Associate.
 
